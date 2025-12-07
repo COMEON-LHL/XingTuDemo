@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyDemo" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_blue</item>
+        <item name="colorPrimaryVariant">@color/brand_blue_deep</item>
+        <item name="colorSecondary">@color/brand_blue</item>
+    </style>
+    <!-- 自定义主题 -->
+    <style name="MyCustomTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- 自定义属性（如标题栏颜色、文字颜色等） -->
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_home"
+        android:icon="@drawable/ic_nav_home_inactive"
+        android:title="首页" />
+    <item
+        android:id="@+id/menu_info"
+        android:icon="@drawable/ic_nav_info"
+        android:title="资讯" />
+    <item
+        android:id="@+id/menu_mine"
+        android:icon="@drawable/ic_nav_mine_inactive"
+        android:title="我的" />
+</menu>
